@@ -17,7 +17,7 @@
         header {
             background-color: #ffffff; /* Fondo blanco */
             padding: 20px 20px;
-            border-bottom: 1px solid #e0e0e0; /* Línea gris claro */
+            border-bottom: 1px solid #f0f0f0; /* Línea gris claro */
             display: flex;
             align-items: center;
             justify-content: space-between;
@@ -32,7 +32,7 @@
         }
         .header-title {
             font-size: 18px; /* Tamaño de fuente reducido */
-            color: #2e3a55; /* Azul oscuro */
+            color: #272844; /* Azul oscuro */
             font-weight: bold;
             margin: 0;
         }
@@ -42,19 +42,19 @@
             align-items: center;
         }
         nav a {
-            color: #2e3a55; /* Azul oscuro */
+            color: #272844; /* Azul oscuro */
             text-decoration: none;
             margin-left: 15px;
         }
         .cum-box {
-            background-color: #f5f5f5; /* Fondo gris claro */
-            border: 1px solid #e0e0e0; /* Borde gris claro */
+            background-color: #f7f7f7; /* Fondo gris claro */
+            border: 1px solid #f0f0f0; /* Borde gris claro */
             text-align: center;
             padding: 10px;
             width: 60px;
             font-size: 16px;
             font-weight: bold;
-            color: #2e3a55; /* Azul oscuro */
+            color: #272844; /* Azul oscuro */
             margin-left: auto; /* Margen automático para alinear a la derecha */
             margin-right: 20px; /* Separación del borde derecho */
         }
@@ -65,7 +65,7 @@
             padding: 0 15px;
             flex: 1;
             background-color: #ffffff; /* Fondo blanco */
-            border: 1px solid #e0e0e0; /* Borde gris claro */
+            border: 1px solid #f0f0f0; /* Borde gris claro */
             border-radius: 8px;
             overflow: hidden; /* Evitar que el contenido sobresalga */
         }
@@ -76,14 +76,14 @@
             font-size: 14px;
         }
         th, td {
-            border: 1px solid #e0e0e0; /* Gris claro */
+            border: 1px solid #f0f0f0; /* Gris claro */
             padding: 8px;
             text-align: center;
         }
         th {
-            background-color: #f5f5f5; /* Fondo gris claro */
+            background-color: #f7f7f7; /* Fondo gris claro */
             font-weight: bold;
-            color: #2e3a55; /* Azul oscuro */
+            color: #272844; /* Azul oscuro */
         }
         .highlight-equivalencia {
             background-color: #e6f5ea; /* Verde muy claro */
@@ -94,18 +94,18 @@
         footer {
             background-color: #ffffff; /* Fondo blanco */
             padding: 10px 20px;
-            border-top: 1px solid #e0e0e0; /* Gris claro */
+            border-top: 1px solid #f0f0f0; /* Gris claro */
             text-align: center;
             font-size: 12px;
             margin-top: auto;
-            color: #2e3a55; /* Azul oscuro */
+            color: #272844; /* Azul oscuro */
         }
         .trimester-header {
-            background-color: #f5f5f5; /* Gris claro */
+            background-color: #f7f7f7; /* Gris claro */
             font-weight: bold;
             text-align: left;
             padding-left: 10px;
-            color: #2e3a55; /* Azul oscuro */
+            color: #272844; /* Azul oscuro */
         }
         .legend {
             display: flex;
@@ -146,7 +146,7 @@
             </div>
             <!-- Cuadro de CUM alineado a la derecha del encabezado -->
             <div class="cum-box">
-                CUM<br>7.6
+                CUM<br><span id="cum"></span>
             </div>
         </div>
     </header>
@@ -360,12 +360,252 @@
                     <td>Sí</td>
                     <td>1er</td>
                 </tr>
+                <!-- TODO: filas 22–27 pendientes (Tercer Trimestre 2024 / inicio de Primer Trimestre 2025) -->
+                <!-- Primer Trimestre 2025 -->
+                <tr class="trimester-header">
+                    <td colspan="6">Primer Trimestre 2025</td>
+                </tr>
+                <tr>
+                    <td>28</td>
+                    <td>Desarrollo Web II</td>
+                    <td>3</td>
+                    <td>8.5</td>
+                    <td>Sí</td>
+                    <td>1er</td>
+                </tr>
+                <tr>
+                    <td>29</td>
+                    <td>Interfaz de Usuario y Experiencia de Usuario</td>
+                    <td>3</td>
+                    <td>8.2</td>
+                    <td>Sí</td>
+                    <td>1er</td>
+                </tr>
+                <tr>
+                    <td>30</td>
+                    <td>Arquitectura y Diseño de Software</td>
+                    <td>3</td>
+                    <td>7.4</td>
+                    <td>Sí</td>
+                    <td>1er</td>
+                </tr>
+                <tr>
+                    <td>31</td>
+                    <td>Desarrollo de Backend</td>
+                    <td>3</td>
+                    <td>7.8</td>
+                    <td>Sí</td>
+                    <td>1er</td>
+                </tr>
+                <!-- Segundo Trimestre 2025 -->
+                <tr class="trimester-header">
+                    <td colspan="6">Segundo Trimestre 2025</td>
+                </tr>
+                <tr>
+                    <td>32</td>
+                    <td>Desarrollo de API's</td>
+                    <td>3</td>
+                    <td>7.8</td>
+                    <td>Sí</td>
+                    <td>1er</td>
+                </tr>
+                <tr>
+                    <td>33</td>
+                    <td>Desarrollo en la Nube I</td>
+                    <td>3</td>
+                    <td>8.0</td>
+                    <td>Sí</td>
+                    <td>1er</td>
+                </tr>
+                <tr>
+                    <td>34</td>
+                    <td>Sistemas de Información y Negocios Digitales</td>
+                    <td>3</td>
+                    <td>8.2</td>
+                    <td>Sí</td>
+                    <td>1er</td>
+                </tr>
+                <tr>
+                    <td>35</td>
+                    <td>Patrones de Diseño</td>
+                    <td>3</td>
+                    <td>8.5</td>
+                    <td>Sí</td>
+                    <td>1er</td>
+                </tr>
+                <!-- Tercer Trimestre 2025 -->
+                <tr class="trimester-header">
+                    <td colspan="6">Tercer Trimestre 2025</td>
+                </tr>
+                <tr>
+                    <td>36</td>
+                    <td>Ciberseguridad</td>
+                    <td>3</td>
+                    <td>8.3</td>
+                    <td>Sí</td>
+                    <td>1er</td>
+                </tr>
+                <tr>
+                    <td>37</td>
+                    <td>Desarrollo en la Nube II</td>
+                    <td>3</td>
+                    <td>9.2</td>
+                    <td>Sí</td>
+                    <td>1er</td>
+                </tr>
+                <tr>
+                    <td>38</td>
+                    <td>Incubadora de Negocios Digitales</td>
+                    <td>3</td>
+                    <td>8.6</td>
+                    <td>Sí</td>
+                    <td>1er</td>
+                </tr>
+                <tr>
+                    <td>39</td>
+                    <td>Mercadeo y Comercio Electrónico</td>
+                    <td>3</td>
+                    <td>7.9</td>
+                    <td>Sí</td>
+                    <td>1er</td>
+                </tr>
+                <!-- Primer Trimestre 2026 -->
+                <tr class="trimester-header">
+                    <td colspan="6">Primer Trimestre 2026</td>
+                </tr>
+                <tr>
+                    <td>40</td>
+                    <td>Gestión de Proyectos Informáticos</td>
+                    <td>3</td>
+                    <td>7.5</td>
+                    <td>Sí</td>
+                    <td>1er</td>
+                </tr>
+                <tr>
+                    <td>41</td>
+                    <td>Arquitectura de Software</td>
+                    <td>3</td>
+                    <td>8.0</td>
+                    <td>Sí</td>
+                    <td>1er</td>
+                </tr>
+                <tr>
+                    <td>42</td>
+                    <td>Innovación e Inteligencia Artificial</td>
+                    <td>3</td>
+                    <td>8.7</td>
+                    <td>Sí</td>
+                    <td>1er</td>
+                </tr>
+                <tr>
+                    <td>43</td>
+                    <td>Liderazgo emprendedor</td>
+                    <td>3</td>
+                    <td>8.2</td>
+                    <td>Sí</td>
+                    <td>1er</td>
+                </tr>
+                <!-- Segundo Trimestre 2026 -->
+                <tr class="trimester-header">
+                    <td colspan="6">Segundo Trimestre 2026</td>
+                </tr>
+                <tr>
+                    <td>44</td>
+                    <td>Análisis y Visualización de Datos</td>
+                    <td>3</td>
+                    <td>8.3</td>
+                    <td>Sí</td>
+                    <td>1er</td>
+                </tr>
+                <tr>
+                    <td>45</td>
+                    <td>Arquitectura Empresarial</td>
+                    <td>3</td>
+                    <td>7.5</td>
+                    <td>Sí</td>
+                    <td>1er</td>
+                </tr>
+                <tr>
+                    <td>46</td>
+                    <td>Transformación Digital e Innovación con IA</td>
+                    <td>3</td>
+                    <td>9.6</td>
+                    <td>Sí</td>
+                    <td>1er</td>
+                </tr>
+                <tr>
+                    <td>47</td>
+                    <td>Inglés para Tecnologías de Información</td>
+                    <td>3</td>
+                    <td>8.9</td>
+                    <td>Sí</td>
+                    <td>1er</td>
+                </tr>
+                <!-- Tercer Trimestre 2026 -->
+                <tr class="trimester-header">
+                    <td colspan="6">Tercer Trimestre 2026</td>
+                </tr>
+                <tr>
+                    <td>48</td>
+                    <td>DevOps</td>
+                    <td>3</td>
+                    <td>8.6</td>
+                    <td>Sí</td>
+                    <td>1er</td>
+                </tr>
+                <tr>
+                    <td>49</td>
+                    <td>Métricas de Software</td>
+                    <td>3</td>
+                    <td>7.3</td>
+                    <td>Sí</td>
+                    <td>1er</td>
+                </tr>
+                <tr>
+                    <td>50</td>
+                    <td>Analítica de Negocios e IA</td>
+                    <td>3</td>
+                    <td>9.3</td>
+                    <td>Sí</td>
+                    <td>1er</td>
+                </tr>
+                <tr>
+                    <td>51</td>
+                    <td>Diseño de Productos</td>
+                    <td>3</td>
+                    <td>7.8</td>
+                    <td>Sí</td>
+                    <td>1er</td>
+                </tr>
             </tbody>
         </table>
     </div>
 
     <footer>
-        © 2024 Escuela Superior de Economía y Negocios ESEN
+        © 2026 Escuela Superior de Economía y Negocios ESEN
     </footer>
+
+    <script>
+        // Calcula el CUM como promedio ponderado por UV de las materias que afectan el CUM
+        (function () {
+            var filas = document.querySelectorAll('tbody tr:not(.trimester-header)');
+            var sumaPonderada = 0;
+            var totalUV = 0;
+            filas.forEach(function (fila) {
+                var celdas = fila.cells;
+                if (celdas.length < 6 || celdas[4].textContent.trim() !== 'Sí') {
+                    return;
+                }
+                var uv = parseFloat(celdas[2].textContent);
+                var nota = parseFloat(celdas[3].textContent);
+                if (isNaN(uv) || isNaN(nota)) {
+                    return;
+                }
+                sumaPonderada += uv * nota;
+                totalUV += uv;
+            });
+            document.getElementById('cum').textContent = totalUV > 0 ? (sumaPonderada / totalUV).toFixed(2) : '-';
+        })();
+    </script>
 </body>
 </html>
